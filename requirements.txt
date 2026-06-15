@@ -1,0 +1,9 @@
+flwr[simulation]
+torch
+torchvision
+segmentation-models-pytorch
+numpy
+opencv-python
+requests
+tqdm
+matplotlib
